@@ -462,8 +462,8 @@
     104
    ],
    "tests/test_mcp.py": [
-    6.57,
-    356
+    5.71,
+    367
    ],
    "tests/test_mcp_connection_login.py": [
     0.27,
@@ -1285,8 +1285,8 @@
     104
    ],
    "tests/test_mcp.py": [
-    14.77,
-    356
+    14.49,
+    367
    ],
    "tests/test_mcp_connection_login.py": [
     0.97,
