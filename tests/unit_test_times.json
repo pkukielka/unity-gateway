@@ -738,14 +738,15 @@
     9
    ],
    "tests/test_claude_poll_hold.py": [
-    2.22,
-    75
+    3.75,
+    74
    ]
   },
   "slow": {
    "tests/test_agent_vscode.py::TestNodeWrapper::test_runs_the_command_with_vscodes_arguments_and_its_exit_code": 3.94,
    "tests/test_ci_time_budgets.py::test_powershell_clock_preserves_native_exit_and_error_semantics[exit-merge_group]": 3.35,
    "tests/test_ci_time_budgets.py::test_powershell_clock_preserves_native_exit_and_error_semantics[exit-pull_request]": 4.36,
+   "tests/test_claude_poll_hold.py::test_replay_poll_loop_cuts_poll_turns_and_keeps_the_final_result": 2.0,
    "tests/test_claude_pty_replay.py::TestLongBlockedPrompt::test_model_switch_waits_for_a_stalled_claude_to_read_the_clear": 2.85,
    "tests/test_claude_smart_routing_v2.py::TestPtyFlow::test_direct_switch_restore_and_replay": 2.27,
    "tests/test_codex_savings.py::test_footer_write_failure_recovers_without_losing_valid_usage[legacy]": 3.01,
@@ -1565,8 +1566,8 @@
     9
    ],
    "tests/test_claude_poll_hold.py": [
-    15.71,
-    75
+    8.43,
+    74
    ]
   },
   "slow": {
@@ -1580,6 +1581,7 @@
    "tests/test_agents_commands.py::TestUnmanagedConfigureRecordsSelfManaged::test_managed_configure_records_nothing": 6.8,
    "tests/test_ci_time_budgets.py::test_budget_diff_uses_merge_parent_when_recorded_base_moved": 3.27,
    "tests/test_claude_desktop.py::test_native_otel_helper_returns_current_headers_on_each_invocation": 2.25,
+   "tests/test_claude_poll_hold.py::test_replay_poll_loop_cuts_poll_turns_and_keeps_the_final_result": 2.99,
    "tests/test_claude_search_provider.py::test_automatic_selection_uses_verified_override": 2.91,
    "tests/test_claude_search_provider.py::test_external_launch_uses_current_helper_and_preserves_configuration": 2.2,
    "tests/test_claude_search_provider.py::test_only_verified_override_suppresses_marked_helpers[alias-external]": 2.53,
