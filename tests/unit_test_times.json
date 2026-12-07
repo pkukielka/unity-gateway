@@ -736,6 +736,10 @@
    "tests/test_pi_timeout_diagnostics.py": [
     0.77,
     9
+   ],
+   "tests/test_claude_poll_hold.py": [
+    2.0,
+    75
    ]
   },
   "slow": {
@@ -1559,6 +1563,10 @@
    "tests/test_pi_timeout_diagnostics.py": [
     0.88,
     9
+   ],
+   "tests/test_claude_poll_hold.py": [
+    7.56,
+    75
    ]
   },
   "slow": {
