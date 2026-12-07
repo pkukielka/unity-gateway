@@ -738,8 +738,8 @@
     9
    ],
    "tests/test_claude_poll_hold.py": [
-    3.75,
-    74
+    2.13,
+    85
    ]
   },
   "slow": {
@@ -1566,8 +1566,8 @@
     9
    ],
    "tests/test_claude_poll_hold.py": [
-    8.43,
-    74
+    11.28,
+    85
    ]
   },
   "slow": {
@@ -1581,7 +1581,7 @@
    "tests/test_agents_commands.py::TestUnmanagedConfigureRecordsSelfManaged::test_managed_configure_records_nothing": 6.8,
    "tests/test_ci_time_budgets.py::test_budget_diff_uses_merge_parent_when_recorded_base_moved": 3.27,
    "tests/test_claude_desktop.py::test_native_otel_helper_returns_current_headers_on_each_invocation": 2.25,
-   "tests/test_claude_poll_hold.py::test_replay_poll_loop_cuts_poll_turns_and_keeps_the_final_result": 2.99,
+   "tests/test_claude_poll_hold.py::test_replay_poll_loop_cuts_poll_turns_and_keeps_the_final_result": 4.29,
    "tests/test_claude_search_provider.py::test_automatic_selection_uses_verified_override": 2.91,
    "tests/test_claude_search_provider.py::test_external_launch_uses_current_helper_and_preserves_configuration": 2.2,
    "tests/test_claude_search_provider.py::test_only_verified_override_suppresses_marked_helpers[alias-external]": 2.53,
