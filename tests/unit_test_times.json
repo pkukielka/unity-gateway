@@ -738,7 +738,7 @@
     9
    ],
    "tests/test_claude_poll_hold.py": [
-    2.0,
+    2.22,
     75
    ]
   },
@@ -1565,7 +1565,7 @@
     9
    ],
    "tests/test_claude_poll_hold.py": [
-    7.56,
+    15.71,
     75
    ]
   },
